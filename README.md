@@ -1,4 +1,4 @@
-# ನುಡಿ ಸೇತು (Nudi Setu): Dialect ➔ Textbook Kannada
+## ನುಡಿ ಸೇತು (Nudi Setu): Dialect ➔ Textbook Kannada
 ### Modalapada 2.0 | Department of Computer Science & Engineering | Ramaiah Institute of Technology
 **Problem 1: Text — Nudi Setu (Dialect to Standard Textbook Kannada)**
 
